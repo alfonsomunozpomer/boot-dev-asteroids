@@ -39,6 +39,12 @@ def main():
 
         pygame.display.flip()
 
+        for asteroid in asteroids:
+            if asteroid.collides(player):
+                print("Game over!")
+                return
+
+
 
 if __name__ == "__main__":
     main()
